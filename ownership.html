@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who gets to edit a job? | Manish Kumar</title>
+<meta name="description" content="Manish Kumar, Python developer and computer science student in Bhopal. Projects, field notes and photographs.">
+<link rel="icon" href="favicon.svg?v=30"><link rel="stylesheet" href="style.css">
+<script defer src="motion.js"></script></head><body class="p-ownership">
+<main class="essay">
+<div class="crumb">[ <a href="index.html">← home</a> / <a href="writing.html">writing</a> ]</div>
+<h1>Who gets to edit a job?</h1>
+<div class="byline">Manish Kumar<br><small>December 2026</small></div>
+<p>Suppose I post a job for an electrician. I notice a typo in the address and correct it. Now imagine another customer, also signed in, making the same edit to my posting.</p>
+<p>Both requests can carry a valid token. Both can contain a perfectly good address. Only one should change the record.</p>
+<p>That’s the distinction I care about when I write a FastAPI route. Authentication gives me the identity behind a request. Authorization asks what that person can do with this particular job.</p>
+<aside>One job. Two accounts. The same proposed edit.</aside>
+<p>A useful test starts with the owner and a second customer. I’d send the edit as the second customer first, check that the API refuses it, then read the job again. The original address should still be there.</p>
+<p>Finally, I’d repeat the edit as the owner. That last step matters. A route that refuses everyone would pass the first half of the test.</p>
+<a href="https://github.com/manish9608mk/MurphAI">MurphAI on GitHub</a>
+</main>
+</body></html>

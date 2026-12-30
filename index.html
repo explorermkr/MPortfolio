@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manish Kumar</title>
+<meta name="description" content="Manish Kumar, Python developer and computer science student in Bhopal. Projects, field notes and photographs.">
+<link rel="icon" href="favicon.svg?v=30"><link rel="stylesheet" href="style.css">
+<script defer src="motion.js"></script></head><body class="p-index">
+<main>
+<header>
+<h1><i>Manish</i> <svg aria-hidden="true" viewBox="0 0 40 40"><path fill="currentColor" d="M20 0C22 15 25 18 40 20C25 22 22 25 20 40C18 25 15 22 0 20C15 18 18 15 20 0Z"/></svg> Kumar</h1>
+<p class="intro">building Python APIs and exploring AI, security and the cloud.</p>
+<a class="mail" href="mailto:manishkumar7033mk@gmail.com">manishkumar7033mk@gmail.com</a>
+<div class="portrait"><img src="manish.webp" width="1199" height="1600" alt="Manish Kumar smiling"></div>
+<nav aria-label="Links">
+<div><h2>On here</h2>
+<a href="writing.html">writing</a>
+<a href="lists.html">lists</a>
+<a href="35mm.html">35mm</a>
+</div>
+<div><h2>My work</h2>
+<a href="https://github.com/manish9608mk/MurphAI">MurphAI</a>
+<a href="Manish-Kumar-Resume.pdf" target="_blank" rel="noopener">résumé</a>
+<a href="Manish-Kumar-Resume.pdf" download="Manish-Kumar-Resume.pdf">download PDF</a>
+</div>
+<div><h2>Elsewhere</h2>
+<a href="https://github.com/manish9608mk">github</a>
+<a href="https://www.linkedin.com/in/manish9608mk/">linkedin</a>
+<a href="https://leetcode.com/u/manish9608mk/">leetcode</a>
+<a href="https://x.com/manish9608mk">x</a>
+<a href="https://www.instagram.com/_explorermk/">instagram</a>
+</div>
+</nav>
+</header>
+<div class="columns">
+<section><h2>Currently</h2>
+<ol>
+<li><p>How does an electrician prove they’re good at their job to someone they’ve never met?</p>
+<p>That’s the question behind <a href="https://github.com/manish9608mk/MurphAI">MurphAI</a>. I’m building a way for workers to keep a record of jobs their customers have confirmed.</p></li>
+<li>I’m studying computer science at LNCT Bhopal, class of 2027. My branch covers the Internet of Things, cyber security and blockchain technology.</li>
+<li>I’ve been selected for Cyber Gurukul 2027, a five-month cybersecurity program in Bhubaneswar.</li>
+</ol></section>
+<section><h2>Previously</h2>
+<ol>
+<li>At SmartBridge, I spent three months working through Google Cloud labs on generative AI. I experimented with prompts and learned how to deploy models.</li>
+<li>During my Cisco Networking Academy internship, I built small networks in Packet Tracer and followed packets through Wireshark to understand what went wrong.</li>
+<li>I built a movie ticket booking app and a Gemini chatbot while learning Python. I keep my exercises and experiments in <a href="https://github.com/manish9608mk/MPython">MPython</a>.</li>
+</ol></section>
+<section><h2>Additionally</h2>
+<ol>
+<li><p>In MurphAI, I’m testing whether a model can predict a good worker–job match. I trained a random forest on synthetic data and tracked the runs in MLflow.</p>
+<p>One question I keep coming back to: what happens to a skilled worker with no history yet?</p></li>
+<li>I use Docker Compose to run the API and database together. I’m also exploring cloud security through AWS permissions, storage and networking.</li>
+<li>I keep <a href="writing.html">short notes</a> on what I’m learning. I practise on <a href="https://leetcode.com/u/manish9608mk/">LeetCode</a> and write about the time and memory trade-offs behind my solutions in <a href="https://github.com/manish9608mk/DSA-MPython">DSA-MPython</a>.</li>
+</ol></section>
+</div>
+</main>
+
+<footer id="mk-footer">
+  <div class="mk-border">
+    <div class="mk-info">
+      <span>Built with ♥ in India</span>
+      <span>▪</span>
+      <span id="mk-time"></span>
+    </div>
+  </div>
+  <canvas id="mk-globe"></canvas>
+</footer>
+
+<style>
+#mk-footer {
+  position: relative;
+  height: 330px;
+  margin: 60px -32px -32px;
+  overflow: hidden;
+}
+
+#mk-globe {
+  position: absolute;
+  width: 480px;
+  height: 480px;
+  left: 33%;
+  top: 0;
+  transform: translateX(-50%);
+  mask-image: linear-gradient(
+    black 48%, transparent 69%
+  );
+  -webkit-mask-image: linear-gradient(
+    black 48%, transparent 69%
+  );
+}
+
+.mk-border {
+  position: absolute;
+  top: 65%;
+  width: 100%;
+  border-top: 1px solid #777;
+  border-bottom: 1px solid #777;
+  padding: 6px 0;
+}
+
+.mk-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-left: 56%;
+  width: 36%;
+  color: #e5e5e5;
+  font: 13px/20px Menlo, monospace;
+  white-space: nowrap;
+}
+
+@media(max-width:1050px) {
+  #mk-globe {
+    width: 400px;
+    height: 400px;
+    left: 27%;
+  }
+
+  .mk-info {
+    margin-left: 51%;
+    width: 46%;
+    font-size: 11px;
+  }
+}
+
+@media(max-width:800px) {
+  #mk-footer {
+    height: calc(min(94vw,420px) * .68 + 90px);
+  }
+
+  #mk-globe {
+    left: 50%;
+    width: min(94vw,420px);
+    height: min(94vw,420px);
+  }
+
+  .mk-border {
+    top: auto;
+    bottom: 24px;
+  }
+
+  .mk-info {
+    margin: auto;
+    width: 94%;
+    justify-content: space-evenly;
+    font-size: 11px;
+  }
+}
+
+@media(max-width:390px) {
+  .mk-info {
+    flex-direction: column;
+  }
+  .mk-info span:nth-child(2) {
+    display: none;
+  }
+}
+</style>
+
+<script>
+function updateIndianTime() {
+  const time = new Date().toLocaleTimeString(
+    'en-GB',
+    {
+      timeZone: 'Asia/Kolkata',
+      hour12: false
+    }
+  );
+
+  document.getElementById('mk-time').textContent =
+    time + ' [GMT+05:30]';
+}
+
+updateIndianTime();
+setInterval(updateIndianTime, 1000);
+</script>
+
+<script type="module">
+import createGlobe from
+  'https://esm.sh/cobe@0.6.3';
+
+const canvas = document.getElementById('mk-globe');
+
+
+let phi = 0;
+let theta = 0.25;
+
+let targetPhi = 0;
+let targetTheta = 0.25;
+
+let velocityX = 0;
+let velocityY = 0;
+let autoSpeed = 0.002;
+
+let dragging = false;
+let lastX = 0;
+let lastY = 0;
+let lastMove = 0;
+let lastFrame = performance.now();
+
+canvas.style.cursor = "grab";
+canvas.style.touchAction = "none";
+canvas.style.userSelect = "none";
+
+canvas.addEventListener("pointerdown", e => {
+  dragging = true;
+  lastX = e.clientX;
+  lastY = e.clientY;
+  lastMove = performance.now();
+
+  velocityX = 0;
+  velocityY = 0;
+  autoSpeed = 0;
+
+  canvas.setPointerCapture(e.pointerId);
+  canvas.style.cursor = "grabbing";
+});
+
+canvas.addEventListener("pointermove", e => {
+  if (!dragging) return;
+
+  const now = performance.now();
+  const dt = Math.max(4, now - lastMove);
+
+  const dx = e.clientX - lastX;
+  const dy = e.clientY - lastY;
+
+  targetPhi += dx * 0.006;
+
+  targetTheta = Math.max(
+    -0.8,
+    Math.min(0.8, targetTheta + dy * 0.003)
+  );
+
+  velocityX = velocityX * 0.65 +
+    (dx * 0.006 * 16.67 / dt) * 0.35;
+
+  velocityY = velocityY * 0.65 +
+    (dy * 0.003 * 16.67 / dt) * 0.35;
+
+  lastX = e.clientX;
+  lastY = e.clientY;
+  lastMove = now;
+});
+
+function release() {
+  if (!dragging) return;
+
+  dragging = false;
+  canvas.style.cursor = "grab";
+
+  if (performance.now() - lastMove > 80) {
+    velocityX = 0;
+    velocityY = 0;
+  }
+
+  velocityX = Math.max(-0.08, Math.min(0.08, velocityX));
+  velocityY = Math.max(-0.04, Math.min(0.04, velocityY));
+}
+
+canvas.addEventListener("pointerup", release);
+canvas.addEventListener("pointercancel", release);
+canvas.addEventListener("lostpointercapture", release);
+
+const globe = createGlobe(canvas, {
+  devicePixelRatio: 2,
+  width: 960,
+  height: 960,
+  phi: 0,
+  theta: 0.25,
+
+  dark: 1,
+  diffuse: 1.4,
+  mapSamples: 32000,
+  mapBrightness: 6,
+
+  baseColor: [0.18, 0.18, 0.18],
+  markerColor: [0.35, 0.60, 1],
+  glowColor: [0.06, 0.06, 0.06],
+
+  markers: [
+    {
+      location: [23.2599, 77.4126],
+      size: 0.055
+    }
+  ],
+
+  onRender: state => {
+    const now = performance.now();
+    const dt = Math.min(3, (now - lastFrame) / 16.67);
+    lastFrame = now;
+
+    if (!dragging) {
+      velocityX *= Math.pow(0.95, dt);
+      velocityY *= Math.pow(0.91, dt);
+
+      autoSpeed += (0.002 - autoSpeed) *
+        (1 - Math.pow(0.985, dt));
+
+      targetPhi += (velocityX + autoSpeed) * dt;
+      targetTheta += velocityY * dt;
+
+      targetTheta = Math.max(
+        -0.8,
+        Math.min(0.8, targetTheta)
+      );
+
+      targetTheta += (0.25 - targetTheta) *
+        (1 - Math.pow(0.994, dt));
+    }
+
+    const ease = 1 - Math.pow(
+      dragging ? 0.76 : 0.88, dt
+    );
+
+    phi += (targetPhi - phi) * ease;
+    theta += (targetTheta - theta) * ease;
+
+    state.phi = phi;
+    state.theta = theta;
+  }
+});
+</script>
+
+
+
+<style id="mk-footer-fix">
+
+#mk-footer {
+  --cx: 30%;
+  --d: 480px;
+  --zoom: 1;
+
+  position: relative;
+  isolation: isolate;
+  height: calc(var(--d) * .72);
+  overflow: hidden;
+  margin-top: 35px;
+}
+
+#mk-globe {
+  position: absolute;
+
+  width: 480px !important;
+  height: 480px !important;
+
+  min-width: 480px !important;
+  min-height: 480px !important;
+
+  max-width: none !important;
+  max-height: none !important;
+
+  aspect-ratio: 1 / 1;
+
+  left: var(--cx);
+  top: 0;
+
+  transform-origin: 50% 0;
+
+  transform:
+    translateX(-50%)
+    scale(var(--zoom));
+
+  z-index: 2;
+
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+
+  -webkit-mask-image: linear-gradient(
+    black 48%,
+    transparent 70%
+  );
+
+  mask-image: linear-gradient(
+    black 48%,
+    transparent 70%
+  );
+}
+
+#mk-globe:active {
+  cursor: grabbing;
+}
+
+#mk-footer .mk-border {
+  position: absolute;
+  width: 100%;
+
+  top: calc(var(--d) * .47);
+  transform: translateY(-50%);
+
+  border: 0;
+  z-index: 1;
+
+  -webkit-mask: none;
+  mask: none;
+
+  --gap: calc(var(--d) * .405);
+
+  --bar: linear-gradient(
+    to right,
+    #777 calc(var(--cx) - var(--gap)),
+    transparent calc(var(--cx) - var(--gap)),
+    transparent calc(var(--cx) + var(--gap)),
+    #777 calc(var(--cx) + var(--gap))
+  );
+
+  background:
+    var(--bar) top / 100% 1px no-repeat,
+    var(--bar) bottom / 100% 1px no-repeat;
+}
+
+@media(min-width:1150px) {
+  #mk-footer {
+    --cx: 33%;
+  }
+}
+
+@media(min-width:801px) and (max-width:1149px) {
+  #mk-footer .mk-info {
+    margin-left: 53%;
+    width: 44%;
+    font-size: 11px;
+  }
+}
+
+@media(max-width:800px) {
+  #mk-footer {
+    --cx: 50%;
+    height: calc(var(--d) + 76px);
+    margin-top: 45px;
+  }
+
+  #mk-globe {
+    -webkit-mask: none;
+    mask: none;
+  }
+
+  #mk-footer .mk-border {
+    top: auto;
+    bottom: 18px;
+    transform: none;
+    background: none;
+    border-top: 1px solid #777;
+    border-bottom: 1px solid #777;
+  }
+
+  #mk-footer .mk-info {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: auto;
+    width: 96%;
+    font-size: 11px;
+  }
+}
+
+@media(min-width:356px) and (max-width:767px) {
+  #mk-footer {
+    margin-right: -56px;
+  }
+}
+
+@media(max-width:390px) {
+  #mk-footer {
+    height: calc(var(--d) + 95px);
+  }
+
+  #mk-footer .mk-info {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  #mk-footer .mk-info span:nth-child(2) {
+    display: none;
+  }
+}
+
+</style>
+
+<script>
+(() => {
+  const footer = document.getElementById("mk-footer");
+
+  function resizeGlobe() {
+    const width = footer.clientWidth;
+
+    const diameter = width <= 800
+      ? Math.min(width, 440)
+      : Math.min(480, width * 0.48);
+
+    footer.style.setProperty(
+      "--d",
+      diameter + "px"
+    );
+
+    footer.style.setProperty(
+      "--zoom",
+      diameter / 480
+    );
+  }
+
+  resizeGlobe();
+
+  const observer = new ResizeObserver(resizeGlobe);
+
+  observer.observe(footer);
+})();
+</script>
+</body></html>

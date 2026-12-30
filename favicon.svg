@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 256 256" width="256" height="256">
+
+<rect width="256" height="256" rx="50" fill="#000"/>
+
+<g transform="translate(12 -12) scale(.89 1.09)">
+<g fill="#fff">
+
+<path d="M22 66H55L90 164L123 66H151V70Q138 70 138 78V178Q138 186 151 186V190H104V186Q119 186 119 178V94L85 192H81L42 84V171Q42 185 57 186V190H22V186Q36 185 36 171V79Q36 70 22 70Z"/>
+
+<path transform="translate(7 0)" d="M152 66H199V70Q184 70 184 78V130L220 84Q230 71 209 70V66H241V70Q234 70 225 82L194 121L231 177Q237 186 244 186V190H200V186Q215 186 209 176L184 137V178Q184 186 197 186V190H152V186Q165 186 165 178V78Q165 70 152 70Z"/>
+
+<path d="M16 145Q18 157 30 159Q18 161 16 173Q14 161 2 159Q14 157 16 145M68 108Q70 117 78 118Q70 119 68 128Q66 119 58 118Q66 117 68 108"/>
+
+</g>
+
+<g fill="none" stroke="white" stroke-width="2.3">
+
+<ellipse cx="44" cy="142" rx="39" ry="10"
+transform="rotate(-32 44 142)"/>
+
+<g transform="translate(88 0) scale(1.225 1) translate(-88 0)">
+<circle cx="88" cy="79" r="16"/>
+<ellipse cx="88" cy="79" rx="8" ry="16"/>
+<path d="M72 79H104M88 63V95M75 70Q88 75 101 70M75 88Q88 83 101 88"/>
+</g>
+
+</g>
+</g>
+</svg>

@@ -15,7 +15,9 @@ This is a lightweight static website built with HTML, CSS, and vanilla JavaScrip
 - `35mm.html` — photography
 - `ownership.html` — ownership
 - `style.css` and `motion.js` — shared styling and interactions
-- `assets/` and root-level image files — visual assets
+- `Manish-Kumar-Resume.pdf` — resume
+- `mk-images/` and root-level image files — visual assets
+- `.nojekyll` — GitHub Pages configuration
 
 ## Local preview
 
